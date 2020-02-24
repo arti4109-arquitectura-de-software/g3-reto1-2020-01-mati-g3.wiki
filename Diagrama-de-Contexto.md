@@ -1,0 +1,1 @@
+![https://github.com/hhruiz2020/imagenes/blob/master/diagramacontexto.JPG](https://github.com/hhruiz2020/imagenes/blob/master/diagramacontexto.JPG)
